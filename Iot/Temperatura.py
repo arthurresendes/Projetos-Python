@@ -3,6 +3,7 @@ import time
 import pandas as pd
 import os
 from dotenv import load_dotenv
+import plotly.express as px
 
 load_dotenv()
 
@@ -49,6 +50,9 @@ while True:
     if sair.lower() == 's':
         df = pd.read_csv(url_pd)
         df.rename(columns={'field1': 'Temperatura', 'field2': 'Umidade', 'field3': 'Pressao', 'field4': 'Vento'},inplace=True)
+        fig = px.line(df, x='created_at', y='Temperatura', title='Gráfico de temperaturas',markers=True)
+        fig.show()
+        fig.write_image('grafico_temperatura.png')
         df.to_excel('dados_thingspeak.xlsx', index=False)
         break
     print("Aguardando novo processo.....")

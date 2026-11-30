@@ -4,8 +4,6 @@ Coleção de projetos práticos desenvolvidos em Python para estudar, demonstrar
 
 O repositório reúne exercícios independentes separados por área de conhecimento. Os projetos podem ser utilizados como laboratório de aprendizagem, referência de implementação ou base para novas aplicações.
 
-Repositório: [arthurresendes/Projetos-Python](https://github.com/arthurresendes/Projetos-Python)
-
 ## Índice
 
 - [Descrição e objetivo](#descrição-e-objetivo)

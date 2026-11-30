@@ -15,8 +15,6 @@ O repositório reúne exercícios independentes separados por área de conhecime
 - [Arquitetura e funcionamento](#arquitetura-e-funcionamento)
 - [Como executar o projeto](#como-executar-o-projeto)
 - [Configuração de APIs e credenciais](#configuração-de-apis-e-credenciais)
-- [Testes e validações](#testes-e-validações)
-- [Limitações técnicas](#limitações-técnicas)
 - [Considerações finais](#considerações-finais)
 
 ## Descrição e objetivo
